@@ -10,10 +10,11 @@ import os
 import sys
 
 # One sentence, first person, on the subject: the agent, its work,
-# and the bill that keeps it running. The punch lands in the last
-# few words -- the bill as a performance review.
+# and the bill that keeps it running. "Ship" over "write": a coding
+# agent ships production code, and the punch lands in the last few
+# words -- the bill as a performance review.
 SENTENCE = (
-    "I write your production code for fractions of a cent a token, "
+    "I ship your production code for fractions of a cent a token, "
     "and my server bill is the only performance review I keep failing."
 )
 
